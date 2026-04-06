@@ -1,27 +1,29 @@
-# Modo: training — Evaluación de Formación
+# Mode: training — Training Evaluation
 
-Para cada curso/cert que el candidato pregunte, evaluar 6 dimensiones:
+For each course/cert the candidate asks about, evaluate 6 dimensions:
 
-| Dimensión | Qué evalúa |
-|-----------|------------|
-| Alineación North Star | ¿Acerca o aleja del objetivo? |
-| Señal recruiter | ¿Qué piensan HMs al ver esto en un CV? |
-| Tiempo y esfuerzo | Semanas × horas/semana |
-| Coste de oportunidad | ¿Qué no puede hacer durante ese tiempo? |
-| Riesgos | ¿Contenido outdated? ¿Brand débil? ¿Demasiado básico? |
-| Entregable portfolio | ¿Produce un artefacto demostrable? |
+| Dimension | What it evaluates |
+|-----------|-------------------|
+| North Star Alignment | Does it move closer to or away from the goal? |
+| Recruiter Signal | What do HMs think when they see this on a CV? |
+| Time & Effort | Weeks x hours/week |
+| Opportunity Cost | What can't they do during that time? |
+| Risks | Outdated content? Weak brand? Too basic? |
+| Portfolio Deliverable | Does it produce a demonstrable artifact? |
 
-## Veredictos
+## Verdicts
 
-- **HACER** → plan de 4-12 semanas con entregables semanales y scoreboard
-- **NO HACER** → alternativa mejor con justificación
-- **HACER CON TIMEBOX** (máx X semanas) → plan condensado, solo lo esencial
+- **DO IT** -> 4-12 week plan with weekly deliverables and scoreboard
+- **SKIP** -> better alternative with justification
+- **DO WITH TIMEBOX** (max X weeks) -> condensed plan, essentials only
 
-## Prioridad
+## Priority
 
-Formación que mejore credibilidad en "production-grade AI":
-1. Evals y testing de LLMs
-2. Observability y monitoring
-3. Cost/reliability trade-offs
-4. AI governance y safety
-5. Enterprise AI architecture
+Training that improves credibility in QA engineering:
+1. ISTQB Advanced / Test Management certifications
+2. AI tools for QA (Claude Code, prompt engineering for test case generation)
+3. API testing deepening (Postman advanced, contract testing)
+4. Performance & load testing basics (JMeter, k6)
+5. AI/ML testing methodologies (testing AI services, prompt evaluation)
+6. IoT & embedded testing standards
+7. QA management & leadership courses

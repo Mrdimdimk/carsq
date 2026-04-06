@@ -22,19 +22,19 @@
 title_filter:
   positive:
     # [CUSTOMIZE] Add keywords matching YOUR target roles
-    # -- AI/ML roles --
-    - "AI"
+    # -- QA/ML roles --
+    - "QA"
     - "ML"
     - "LLM"
     - "Agent"
     - "Agentic"
-    - "GenAI"
-    - "Generative AI"
+    - "GenQA"
+    - "Generative QA"
     - "NLP"
     - "LLMOps"
     - "MLOps"
-    - "Voice AI"
-    - "Conversational AI"
+    - "Voice QA"
+    - "Conversational QA"
     - "Speech"
     # -- Engineering roles --
     - "Platform Engineer"
@@ -71,13 +71,13 @@ title_filter:
     - "Firmware"
     - "FPGA"
     - "ASIC"
-    - "Blockchain"
+    - "BlockchQAn"
     - "Web3"
     - "Crypto"
     - "Salesforce Admin"
     - "SAP "
     - "Oracle EBS"
-    - "Mainframe"
+    - "MQAnframe"
     - "COBOL"
   seniority_boost:
     # These prefixes add relevance but are not required
@@ -94,57 +94,57 @@ title_filter:
 
 search_queries:
   # -- Ashby --
-  - name: Ashby — AI PM
-    query: 'site:jobs.ashbyhq.com "AI Product Manager" OR "Senior Product Manager AI" remote'
+  - name: Ashby — QA PM
+    query: 'site:jobs.ashbyhq.com "QA Product Manager" OR "Senior Product Manager QA" remote'
     enabled: true
 
   - name: Ashby — Solutions Architect
-    query: 'site:jobs.ashbyhq.com "Solutions Architect" AI OR automation remote'
+    query: 'site:jobs.ashbyhq.com "Solutions Architect" QA OR automation remote'
     enabled: true
 
-  - name: Ashby — AI Engineer
-    query: 'site:jobs.ashbyhq.com "AI Engineer" OR "LLM Engineer" OR "Forward Deployed" remote'
+  - name: Ashby — QA Engineer
+    query: 'site:jobs.ashbyhq.com "QA Engineer" OR "LLM Engineer" OR "Forward Deployed" remote'
     enabled: true
 
   - name: Ashby — Agentic
-    query: 'site:jobs.ashbyhq.com "Agentic" OR "AI Agent" OR "Automation Architect" remote'
+    query: 'site:jobs.ashbyhq.com "Agentic" OR "QA Agent" OR "Automation Architect" remote'
     enabled: true
 
   # -- Greenhouse --
-  - name: Greenhouse — AI PM
-    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "AI Product Manager" OR "Senior Product Manager" AI remote'
+  - name: Greenhouse — QA PM
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "QA Product Manager" OR "Senior Product Manager" QA remote'
     enabled: true
 
   - name: Greenhouse — SA & FDE
-    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Solutions Architect" OR "Forward Deployed" AI remote'
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Solutions Architect" OR "Forward Deployed" QA remote'
     enabled: true
 
-  - name: Greenhouse — AI Engineer
-    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "AI Engineer" OR "LLM" OR "Agentic" remote'
+  - name: Greenhouse — QA Engineer
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "QA Engineer" OR "LLM" OR "Agentic" remote'
     enabled: true
 
   # -- Lever --
-  - name: Lever — AI PM
-    query: 'site:jobs.lever.co "AI Product Manager" OR "Solutions Architect" AI remote'
+  - name: Lever — QA PM
+    query: 'site:jobs.lever.co "QA Product Manager" OR "Solutions Architect" QA remote'
     enabled: true
 
-  - name: Lever — AI Roles
-    query: 'site:jobs.lever.co "AI Engineer" OR "Agentic" OR "LLMOps" OR "Automation" remote'
+  - name: Lever — QA Roles
+    query: 'site:jobs.lever.co "QA Engineer" OR "Agentic" OR "LLMOps" OR "Automation" remote'
     enabled: true
 
   # -- Wellfound (startups) --
-  - name: Wellfound — AI PM
-    query: 'site:wellfound.com "AI Product Manager" OR "AI Solutions" remote'
+  - name: Wellfound — QA PM
+    query: 'site:wellfound.com "QA Product Manager" OR "QA Solutions" remote'
     enabled: true
 
   # -- Workable --
-  - name: Workable — AI Roles
-    query: 'site:apply.workable.com "AI" "Product Manager" OR "Solutions Architect" OR "AI Engineer" remote'
+  - name: Workable — QA Roles
+    query: 'site:apply.workable.com "QA" "Product Manager" OR "Solutions Architect" OR "QA Engineer" remote'
     enabled: true
 
   # -- No-Code / Low-Code / Automation --
   - name: Ashby — No-Code & Automation
-    query: 'site:jobs.ashbyhq.com "no-code" OR "low-code" OR "automation engineer" OR "n8n" OR "Make" OR "Airtable" remote senior'
+    query: 'site:jobs.ashbyhq.com "no-code" OR "low-code" OR "automation engineer" OR "n8n" OR "Make" OR "QArtable" remote senior'
     enabled: true
 
   - name: Greenhouse — No-Code & Automation
@@ -152,31 +152,31 @@ search_queries:
     enabled: true
 
   - name: GTM Engineer — All portals
-    query: '"GTM Engineer" OR "RevOps Engineer" OR "Growth Engineer" automation Airtable OR Make OR Clay remote'
+    query: '"GTM Engineer" OR "RevOps Engineer" OR "Growth Engineer" automation QArtable OR Make OR Clay remote'
     enabled: true
 
-  # -- Voice AI & Conversational AI --
-  - name: Voice AI — FDE & SA
-    query: 'site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com "Voice AI" OR "Conversational AI" OR "Speech" "Solutions" OR "Forward Deployed" OR "Customer Engineer"'
+  # -- Voice QA & Conversational QA --
+  - name: Voice QA — FDE & SA
+    query: 'site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com "Voice QA" OR "Conversational QA" OR "Speech" "Solutions" OR "Forward Deployed" OR "Customer Engineer"'
     enabled: true
 
-  - name: Voice AI — AI Engineer
-    query: 'site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com "Voice" OR "Speech" "AI Engineer" OR "Deployment" OR "Integration"'
+  - name: Voice QA — QA Engineer
+    query: 'site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com "Voice" OR "Speech" "QA Engineer" OR "Deployment" OR "Integration"'
     enabled: true
 
-  # -- Contact Center AI --
-  - name: Contact Center AI — SA & SE
-    query: '"contact center" OR "customer service" "AI" "Solutions Architect" OR "Solutions Engineer" OR "Forward Deployed" remote'
+  # -- Contact Center QA --
+  - name: Contact Center QA — SA & SE
+    query: '"contact center" OR "customer service" "QA" "Solutions Architect" OR "Solutions Engineer" OR "Forward Deployed" remote'
     enabled: true
 
   # -- FDE specific (cross-portal) --
   - name: FDE & Deployed Engineer — All portals
-    query: '"Forward Deployed Engineer" OR "Deployed Engineer" OR "Deployment Engineer" AI site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com OR site:jobs.lever.co'
+    query: '"Forward Deployed Engineer" OR "Deployed Engineer" OR "Deployment Engineer" QA site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com OR site:jobs.lever.co'
     enabled: true
 
   # -- RemoteFront (aggregator) --
-  - name: RemoteFront — AI & Automation
-    query: 'site:remotefront.com "AI Engineer" OR "Solutions Engineer" OR "Automation" OR "LLM" OR "Agent" remote'
+  - name: RemoteFront — QA & Automation
+    query: 'site:remotefront.com "QA Engineer" OR "Solutions Engineer" OR "Automation" OR "LLM" OR "Agent" remote'
     enabled: true
 
 # -- Tracked companies --
@@ -186,56 +186,56 @@ search_queries:
 
 tracked_companies:
 
-  # -- AI Labs & LLM providers --
+  # -- QA Labs & LLM providers --
 
   - name: Anthropic
     careers_url: https://job-boards.greenhouse.io/anthropic
     api: https://boards-api.greenhouse.io/v1/boards/anthropic/jobs
     enabled: true
 
-  - name: OpenAI
-    careers_url: https://openai.com/careers
+  - name: OpenQA
+    careers_url: https://openQA.com/careers
     scan_method: websearch
-    scan_query: 'site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"'
+    scan_query: 'site:openQA.com/careers "Solutions" OR "Forward Deployed" OR "QA Engineer"'
     enabled: true
 
-  # -- Voice AI & Conversational AI --
+  # -- Voice QA & Conversational QA --
 
-  - name: PolyAI
-    careers_url: https://job-boards.eu.greenhouse.io/polyai
-    api: https://boards-api.greenhouse.io/v1/boards/polyai/jobs
-    notes: "UK. Voice AI for enterprise contact centers."
+  - name: PolyQA
+    careers_url: https://job-boards.eu.greenhouse.io/polyQA
+    api: https://boards-api.greenhouse.io/v1/boards/polyQA/jobs
+    notes: "UK. Voice QA for enterprise contact centers."
     enabled: true
 
   - name: Parloa
     careers_url: https://job-boards.eu.greenhouse.io/parloa
     api: https://boards-api.greenhouse.io/v1/boards/parloa/jobs
-    notes: "Berlin EMEA. Voice AI enterprise."
+    notes: "Berlin EMEA. Voice QA enterprise."
     enabled: true
 
   - name: Intercom
     careers_url: https://job-boards.greenhouse.io/intercom
     api: https://boards-api.greenhouse.io/v1/boards/intercom/jobs
-    notes: "Dublin EMEA. Fin AI agent."
+    notes: "Dublin EMEA. Fin QA agent."
     enabled: true
 
-  - name: Hume AI
-    careers_url: https://job-boards.greenhouse.io/humeai
-    api: https://boards-api.greenhouse.io/v1/boards/humeai/jobs
-    notes: "NYC. Empathic voice AI."
+  - name: Hume QA
+    careers_url: https://job-boards.greenhouse.io/humeQA
+    api: https://boards-api.greenhouse.io/v1/boards/humeQA/jobs
+    notes: "NYC. Empathic voice QA."
     enabled: true
 
   - name: ElevenLabs
     careers_url: https://jobs.ashbyhq.com/elevenlabs
     scan_method: websearch
     scan_query: 'site:jobs.ashbyhq.com/elevenlabs'
-    notes: "Voice AI TTS leader."
+    notes: "Voice QA TTS leader."
     enabled: true
 
   - name: Deepgram
     careers_url: https://jobs.ashbyhq.com/deepgram
     scan_method: websearch
-    scan_query: 'site:deepgram.com/careers OR "deepgram" "Solutions" OR "AI Engineer" site:jobs.ashbyhq.com'
+    scan_query: 'site:deepgram.com/careers OR "deepgram" "Solutions" OR "QA Engineer" site:jobs.ashbyhq.com'
     notes: "STT/TTS APIs."
     enabled: true
 
@@ -243,35 +243,35 @@ tracked_companies:
     careers_url: https://jobs.ashbyhq.com/vapi
     scan_method: websearch
     scan_query: 'site:jobs.ashbyhq.com/vapi'
-    notes: "Voice AI infrastructure."
+    notes: "Voice QA infrastructure."
     enabled: true
 
-  - name: Bland AI
+  - name: Bland QA
     careers_url: https://jobs.ashbyhq.com/bland
     scan_method: websearch
     scan_query: 'site:jobs.ashbyhq.com/bland'
     notes: "Voice phone agents. $65M Series B."
     enabled: true
 
-  # -- AI-native platforms (FDE/SA teams) --
+  # -- QA-native platforms (FDE/SA teams) --
 
   - name: Retool
     careers_url: https://retool.com/careers
     scan_method: websearch
-    scan_query: 'site:retool.com/careers "Deployed" OR "AI" OR "Solutions"'
+    scan_query: 'site:retool.com/careers "Deployed" OR "QA" OR "Solutions"'
     notes: "London. Popularized Deployed Engineer role."
     enabled: true
 
-  - name: Airtable
-    careers_url: https://job-boards.greenhouse.io/airtable
-    api: https://boards-api.greenhouse.io/v1/boards/airtable/jobs
-    notes: "No-code + AI platform."
+  - name: QArtable
+    careers_url: https://job-boards.greenhouse.io/QArtable
+    api: https://boards-api.greenhouse.io/v1/boards/QArtable/jobs
+    notes: "No-code + QA platform."
     enabled: true
 
   - name: Vercel
     careers_url: https://job-boards.greenhouse.io/vercel
     api: https://boards-api.greenhouse.io/v1/boards/vercel/jobs
-    notes: "AI SDK, v0.dev. Frontend AI tooling."
+    notes: "QA SDK, v0.dev. Frontend QA tooling."
     enabled: true
 
   - name: Temporal
@@ -280,52 +280,52 @@ tracked_companies:
     notes: "Workflow orchestration."
     enabled: true
 
-  - name: Arize AI
-    careers_url: https://job-boards.greenhouse.io/arizeai
-    api: https://boards-api.greenhouse.io/v1/boards/arizeai/jobs
-    notes: "LLMOps / AI observability."
+  - name: Arize QA
+    careers_url: https://job-boards.greenhouse.io/arizeQA
+    api: https://boards-api.greenhouse.io/v1/boards/arizeQA/jobs
+    notes: "LLMOps / QA observability."
     enabled: true
 
   - name: RunPod
     careers_url: https://job-boards.greenhouse.io/runpod
     api: https://boards-api.greenhouse.io/v1/boards/runpod/jobs
-    notes: "GPU cloud for AI."
+    notes: "GPU cloud for QA."
     enabled: true
 
   - name: Glean
     careers_url: https://job-boards.greenhouse.io/gleanwork
     api: https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs
-    notes: "Enterprise AI search."
+    notes: "Enterprise QA search."
     enabled: true
 
-  # -- Contact Center AI & CX --
+  # -- Contact Center QA & CX --
 
   - name: Ada
     careers_url: https://job-boards.greenhouse.io/ada
     scan_method: websearch
-    scan_query: '"ada.cx" OR "ada" "AI" "Solutions" OR "Engineer" site:jobs.ashbyhq.com OR site:job-boards.greenhouse.io'
-    notes: "Toronto + remote. AI customer service."
+    scan_query: '"ada.cx" OR "ada" "QA" "Solutions" OR "Engineer" site:jobs.ashbyhq.com OR site:job-boards.greenhouse.io'
+    notes: "Toronto + remote. QA customer service."
     enabled: true
 
   - name: LivePerson
     careers_url: https://liveperson.com/company/careers
     scan_method: websearch
-    scan_query: 'site:liveperson.com/careers OR "liveperson" "Solutions" OR "AI" site:job-boards.greenhouse.io'
-    notes: "Remote EMEA. Conversational AI enterprise."
+    scan_query: 'site:liveperson.com/careers OR "liveperson" "Solutions" OR "QA" site:job-boards.greenhouse.io'
+    notes: "Remote EMEA. Conversational QA enterprise."
     enabled: true
 
   - name: Sierra
     careers_url: https://jobs.ashbyhq.com/sierra
     scan_method: websearch
-    scan_query: '"sierra.ai" "AI" "Forward Deployed" OR "Applied" OR "Solutions" site:jobs.ashbyhq.com'
-    notes: "Bret Taylor (ex-CEO Salesforce). AI customer agents."
+    scan_query: '"sierra.QA" "QA" "Forward Deployed" OR "Applied" OR "Solutions" site:jobs.ashbyhq.com'
+    notes: "Bret Taylor (ex-CEO Salesforce). QA customer agents."
     enabled: true
 
   - name: Decagon
     careers_url: https://jobs.ashbyhq.com/decagon
     scan_method: websearch
-    scan_query: '"decagon" "AI" "Forward Deployed" OR "Solutions" site:jobs.ashbyhq.com'
-    notes: "AI customer support agents."
+    scan_query: '"decagon" "QA" "Forward Deployed" OR "Solutions" site:jobs.ashbyhq.com'
+    notes: "QA customer support agents."
     enabled: true
 
   # -- Enterprise comms & contact center --
@@ -333,46 +333,46 @@ tracked_companies:
   - name: Talkdesk
     careers_url: https://www.talkdesk.com/careers
     scan_method: websearch
-    scan_query: 'site:talkdesk.com/careers "AI" OR "Solutions Architect" OR "AI Engineer"'
-    notes: "Lisbon. Contact center AI. EMEA friendly."
+    scan_query: 'site:talkdesk.com/careers "QA" OR "Solutions Architect" OR "QA Engineer"'
+    notes: "Lisbon. Contact center QA. EMEA friendly."
     enabled: true
 
   - name: Twilio
     careers_url: https://www.twilio.com/en-us/company/jobs
     scan_method: websearch
-    scan_query: 'site:twilio.com/company/jobs "AI" OR "Voice" "Solutions" OR "Architect"'
+    scan_query: 'site:twilio.com/company/jobs "QA" OR "Voice" "Solutions" OR "Architect"'
     notes: "Voice/messaging infrastructure."
     enabled: true
 
   - name: Dialpad
     careers_url: https://www.dialpad.com/careers
     scan_method: websearch
-    scan_query: '"dialpad" "AI" "Solutions" OR "Engineer" site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com'
-    notes: "Voice AI for business comms."
+    scan_query: '"dialpad" "QA" "Solutions" OR "Engineer" site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com'
+    notes: "Voice QA for business comms."
     enabled: true
 
   - name: Gong
     careers_url: https://www.gong.io/careers
     scan_method: websearch
-    scan_query: 'site:gong.io/careers "AI" OR "Solutions" OR "Architect"'
-    notes: "Revenue intelligence with voice AI."
+    scan_query: 'site:gong.io/careers "QA" OR "Solutions" OR "Architect"'
+    notes: "Revenue intelligence with voice QA."
     enabled: true
 
   - name: Genesys
     careers_url: https://www.genesys.com/careers
     scan_method: websearch
-    scan_query: 'site:genesys.com/careers "AI" "Solutions Architect" OR "AI Engineer"'
-    notes: "Contact center cloud + AI."
+    scan_query: 'site:genesys.com/careers "QA" "Solutions Architect" OR "QA Engineer"'
+    notes: "Contact center cloud + QA."
     enabled: true
 
   - name: Salesforce
     careers_url: https://careers.salesforce.com
     scan_method: websearch
-    scan_query: 'site:careers.salesforce.com "Forward Deployed" OR "AI Engineer" OR "Agentforce"'
-    notes: "Agentforce = AI agents platform."
+    scan_query: 'site:careers.salesforce.com "Forward Deployed" OR "QA Engineer" OR "Agentforce"'
+    notes: "Agentforce = QA agents platform."
     enabled: true
 
-  # -- AI infra & LLMOps --
+  # -- QA infra & LLMOps --
 
   - name: Langfuse
     careers_url: https://langfuse.com/careers
@@ -384,15 +384,15 @@ tracked_companies:
   - name: Lindy
     careers_url: https://jobs.ashbyhq.com/lindy
     scan_method: websearch
-    scan_query: '"lindy.ai" "AI" "Forward Deployed" OR "Solutions" site:jobs.ashbyhq.com'
-    notes: "AI agent management platform."
+    scan_query: '"lindy.QA" "QA" "Forward Deployed" OR "Solutions" site:jobs.ashbyhq.com'
+    notes: "QA agent management platform."
     enabled: true
 
   - name: Cognigy
     careers_url: https://careers.cognigy.com
     scan_method: websearch
-    scan_query: '"cognigy" careers "AI" OR "Solutions" OR "Engineer"'
-    notes: "Dusseldorf EMEA. Conversational AI enterprise."
+    scan_query: '"cognigy" careers "QA" OR "Solutions" OR "Engineer"'
+    notes: "Dusseldorf EMEA. Conversational QA enterprise."
     enabled: true
 
   - name: Speechmatics
@@ -429,12 +429,12 @@ tracked_companies:
 
   - name: Cohere
     careers_url: https://jobs.ashbyhq.com/cohere
-    notes: "AI/LLM provider. Toronto + remote."
+    notes: "QA/LLM provider. Toronto + remote."
     enabled: true
 
-  - name: LangChain
-    careers_url: https://jobs.ashbyhq.com/langchain
-    notes: "LangChain/LangSmith framework."
+  - name: LangChQAn
+    careers_url: https://jobs.ashbyhq.com/langchQAn
+    notes: "LangChQAn/LangSmith framework."
     enabled: true
 
   - name: Pinecone
@@ -444,9 +444,9 @@ tracked_companies:
 
   # -- Lever-based (Playwright direct) --
 
-  - name: Mistral AI
+  - name: Mistral QA
     careers_url: https://jobs.lever.co/mistral
-    notes: "Paris. European AI lab."
+    notes: "Paris. European QA lab."
     enabled: true
 
   - name: Weights & Biases
@@ -472,7 +472,7 @@ tracked_companies:
     careers_url: https://jobs.ashbyhq.com/attio
     scan_method: websearch
     scan_query: 'site:attio.com/careers OR site:jobs.ashbyhq.com/attio'
-    notes: "Remote EU. AI-native CRM. Series B $52M."
+    notes: "Remote EU. QA-native CRM. Series B $52M."
     enabled: true
 
   - name: Tinybird
@@ -482,11 +482,11 @@ tracked_companies:
     notes: "Remote. Real-time data platform."
     enabled: true
 
-  - name: Clarity AI
-    careers_url: https://jobs.lever.co/clarity-ai
+  - name: Clarity QA
+    careers_url: https://jobs.lever.co/clarity-QA
     scan_method: websearch
-    scan_query: 'site:clarity.ai/careers OR site:jobs.lever.co/clarity-ai'
-    notes: "Madrid/Remote. Sustainability analytics with AI."
+    scan_query: 'site:clarity.QA/careers OR site:jobs.lever.co/clarity-QA'
+    notes: "Madrid/Remote. SustQAnability analytics with QA."
     enabled: true
 
   - name: Travelperk

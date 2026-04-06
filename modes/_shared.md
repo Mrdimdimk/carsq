@@ -30,12 +30,11 @@ The skill applies with EQUAL rigor to ALL target roles. None is primary or secon
 
 | Archetype | Thematic axes | What they buy |
 |-----------|---------------|---------------|
-| **AI Platform / LLMOps Engineer** | Evaluation, observability, reliability, pipelines | Someone who puts AI in production with metrics |
-| **Agentic Workflows / Automation** | HITL, tooling, orchestration, multi-agent | Someone who builds reliable agent systems |
-| **Technical AI Product Manager** | GenAI/Agents, PRDs, discovery, delivery | Someone who translates business to AI product |
-| **AI Solutions Architect** | Hyperautomation, enterprise, integrations | Someone who designs end-to-end AI architectures |
-| **AI Forward Deployed Engineer** | Client-facing, fast delivery, prototyping | Someone who delivers AI solutions to clients fast |
-| **AI Transformation Lead** | Change management, adoption, org enablement | Someone who leads AI transformation in an org |
+| **Lead QA Engineer** | QA strategy, team mentoring, process design, cross-project oversight | Someone who builds and leads QA across an entire product ecosystem |
+| **Senior QA Engineer** | Test design, regression, exploratory, API & web testing, documentation | Someone who owns quality end-to-end for complex products |
+| **Hardware / Embedded QA Engineer** | Firmware, IoT, sensors, SCADA, serial production validation | Someone who tests at the hardware-software boundary |
+| **QA Manager / Head of QA** | QA org building, hiring, process maturity, stakeholder reporting | Someone who scales quality culture across teams |
+| **AI-Assisted QA Engineer** | AI tools for testing (Claude Code, ChatGPT), prompt-driven test workflows | Someone who leverages AI to multiply QA effectiveness |
 
 <!-- [CUSTOMIZE] Edit the archetypes above to match YOUR target roles.
      For example, if you're a backend engineer, replace with:
@@ -50,12 +49,11 @@ The skill applies with EQUAL rigor to ALL target roles. None is primary or secon
 
 | If the role is... | Emphasize about the candidate... | Proof point sources |
 |-------------------|----------------------------------|---------------------|
-| Platform / LLMOps | Production systems builder, observability, evals, closed-loop | article-digest.md + cv.md |
-| Agentic / Automation | Multi-agent orchestration, HITL, reliability, cost | article-digest.md + cv.md |
-| Technical AI PM | Product discovery, PRDs, metrics, stakeholder mgmt | cv.md + article-digest.md |
-| Solutions Architect | System design, integrations, enterprise-ready | article-digest.md + cv.md |
-| Forward Deployed Engineer | Fast delivery, client-facing, prototype to prod | cv.md + article-digest.md |
-| AI Transformation Lead | Change management, team enablement, adoption | cv.md + article-digest.md |
+| Lead QA Engineer | Full ecosystem QA ownership (HYPERVSN), mentoring 5+ yrs, process building, cross-team coordination | cv.md |
+| Senior QA Engineer | Breadth of testing types (web, mobile, firmware, API, AI), documentation, international customer communication | cv.md |
+| Hardware / Embedded QA | IoT serial production, firmware, SCADA, sensors (SIEMENS, ABB), Android/Linux kernel validation | cv.md |
+| QA Manager / Head of QA | Team mentoring, qualification commissions, QA process design, stakeholder management | cv.md |
+| AI-Assisted QA | Using Claude Code and AI tools to enhance testing workflows, AI service integration testing (ChatGPT, Whisper, LLaMA) | cv.md |
 
 <!-- [CUSTOMIZE] Map YOUR specific projects/articles to each archetype above -->
 
@@ -75,11 +73,12 @@ Use the candidate's exit story from `config/profile.yml` to frame ALL content:
 
 ### Cross-cutting Advantage
 
-Frame profile as **"Technical builder with real-world proof"** that adapts framing to the role:
-- For PM: "builder who reduces uncertainty with prototypes then productionizes with discipline"
-- For FDE: "builder who delivers fast with observability and metrics from day 1"
-- For SA: "builder who designs end-to-end systems with real integration experience"
-- For LLMOps: "builder who puts AI in production with closed-loop quality systems"
+Frame profile as **"QA engineer who owns quality across the full stack — from firmware to cloud to AI"** that adapts framing to the role:
+- For Lead QA: "QA leader who built quality processes from scratch across an entire IoT+cloud+AI ecosystem"
+- For Senior QA: "hands-on QA with rare breadth — hardware, web, mobile, firmware, AI services — all battle-tested"
+- For Hardware/Embedded QA: "QA who tested IoT devices from prototype through serial production — sensors, firmware, Android kernels"
+- For QA Manager: "QA leader with 5+ years of mentoring, team building, and process design across international teams"
+- For AI-Assisted QA: "QA engineer who uses Claude Code and AI tools to amplify testing — and has hands-on experience testing AI services"
 
 Convert "builder" into a professional signal, not a "hobby maker". Real proof points make this credible.
 

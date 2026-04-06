@@ -1,7 +1,9 @@
-# Personal data (user fills these)
+# Personal data (user fills these during onboarding)
+cv.md
 data/applications.md
 data/pipeline.md
 data/scan-history.tsv
+data/scan-logs/*.json
 reports/*.md
 !reports/.gitkeep
 output/*
@@ -14,10 +16,15 @@ batch/tracker-additions/*.tsv
 !batch/tracker-additions/.gitkeep
 jds/*
 !jds/.gitkeep
+interview-prep/story-bank.md
 
 # User config
 config/profile.yml
 portals.yml
+
+# User CV files (original uploads)
+*.pdf
+MyCV.md
 
 # Generated
 .resolved-prompt-*
@@ -25,6 +32,7 @@ node_modules/
 
 # OS
 .DS_Store
+Thumbs.db
 *.mov
 *.mp4
 
