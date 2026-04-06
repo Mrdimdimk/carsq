@@ -89,12 +89,41 @@ Levels are additive — all run, results are merged and deduplicated.
    - `applications.md` → normalized company + role already evaluated
    - `pipeline.md` → exact URL already in pending or processed
 
-9. **For each new offer that passes filters**:
-   a. Add to `pipeline.md` "Pending" section: `- [ ] {url} | {company} | {title}`
-   b. Register in `scan-history.tsv`: `{url}\t{date}\t{query_name}\t{title}\t{company}\tadded`
+9. **VERIFY each candidate offer is still active (MANDATORY)**:
 
-10. **Offers filtered by title**: register in `scan-history.tsv` with status `skipped_title`
-11. **Duplicate offers**: register with status `skipped_dup`
+   WebSearch results are often stale — vacancies closed months or years ago still appear in Google index. Every offer MUST be verified before adding to pipeline.
+
+   **Verification method (in order of preference):**
+
+   a. **Playwright** (preferred): `browser_navigate` to the offer URL → `browser_snapshot` → read the page content.
+   b. **WebFetch** (fallback if Playwright unavailable): fetch the URL and read HTML content.
+
+   **How to determine if a vacancy is ACTIVE:**
+   - **ACTIVE** = page contains a job description (responsibilities/requirements/qualifications) AND an Apply button/link. Add to pipeline.
+   - **CLOSED** = page explicitly says "closed", "no longer accepting", "this position has been filled", "expired", "removed", or redirects to a generic careers/404 page without a specific JD. Do NOT add.
+   - **AMBIGUOUS** = page loads but content is unclear (heavy SPA, login required, CAPTCHA). Mark as `unverified` and add to pipeline with a note.
+
+   **Signs of a closed vacancy:**
+   - "This job is no longer available"
+   - "Position closed" / "Listing expired"
+   - "This role has been filled"
+   - Redirect to company homepage or generic job board page
+   - 404 / 410 HTTP status
+   - Page shows only a navbar/footer with no JD content
+   - Date on the posting is older than 90 days with no "still accepting" indicator
+
+   **Execution:** verify in batches of 5-10 (parallel). For each batch, navigate to each URL, snapshot, classify as active/closed/ambiguous.
+
+   **Performance note:** This step is slower but critical. A pipeline full of dead links wastes more time than the verification takes.
+
+10. **For each VERIFIED ACTIVE offer**:
+    a. Add to `pipeline.md` "Pending" section: `- [ ] {url} | {company} | {title}`
+    b. Register in `scan-history.tsv`: `{url}\t{date}\t{query_name}\t{title}\t{company}\tadded`
+
+11. **For each VERIFIED CLOSED offer**: register in `scan-history.tsv` with status `skipped_closed`
+12. **For each AMBIGUOUS offer**: add to pipeline with `(unverified)` tag: `- [ ] {url} | {company} | {title} (unverified)`
+13. **Offers filtered by title**: register in `scan-history.tsv` with status `skipped_title`
+14. **Duplicate offers**: register with status `skipped_dup`
 
 ## Title and Company Extraction from WebSearch Results
 
@@ -136,9 +165,12 @@ Use the Write tool to create the file. Structure:
   "queries_executed": 21,
   "total_found": 74,
   "filtered_relevant": 67,
+  "verified_active": 42,
+  "verified_closed": 20,
+  "verified_ambiguous": 5,
   "skipped_title": 5,
   "skipped_dup": 2,
-  "added_to_pipeline": 67,
+  "added_to_pipeline": 42,
   "sources": {
     "greenhouse_api": { "queried": 5, "found": 2 },
     "websearch": { "queried": 16, "found": 72 }
@@ -180,7 +212,9 @@ Use the Write tool to create the file. Structure:
 - `source` — portal/query name that found it
 - `location` — city/country/remote if detectable, otherwise `"unknown"`
 - `seniority_boost` — true if title contains Senior/Staff/Lead/Head/Principal/Director
-- `status` — `"added"` or `"skipped_title"` or `"skipped_dup"`
+- `verified` — `"active"`, `"closed"`, or `"ambiguous"` (MANDATORY for all offers)
+- `verified_detail` — human-readable reason (e.g., "Apply button present", "Position filled 2023", "404")
+- `status` — `"added"`, `"skipped_title"`, `"skipped_dup"`, or `"skipped_closed"`
 
 **Filename uses local time** (CET) in ISO format with dashes instead of colons: `scan-2026-04-06T14-30-00.json`
 
@@ -194,11 +228,18 @@ Portal Scan — {YYYY-MM-DD}
 Queries executed: N
 Offers found: N total
 Filtered by title: N relevant
+Verified active: N
+Verified closed: N (removed — stale/expired)
+Verified ambiguous: N (added as unverified)
 Duplicates: N (already evaluated or in pipeline)
 New added to pipeline.md: N
 Session log: data/scan-logs/scan-{timestamp}.json
 
   + {company} | {title} | {query_name}
+  ...
+
+  CLOSED:
+  x {company} | {title} | reason (e.g., "Position filled", "404")
   ...
 
 → Run /career-ops pipeline to evaluate the new offers.
